@@ -8443,7 +8443,6 @@
               ],
               "properties": {
                 "chapters": {
-                  "type": "object",
                   "allOf": [
                     {
                       "$ref": "#/components/schemas/PagingSimplifiedChapterObject"
